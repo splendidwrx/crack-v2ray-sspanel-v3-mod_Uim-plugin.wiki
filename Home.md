@@ -1,6 +1,6 @@
 ### 这是一份肮脏的wiki
 
-# 需要呵护式技术支持请付费。
+# 需要呵护式技术支持请去支持正版。
 Welcome to the v2ray-sspanel-v3-mod_Uim-plugin wiki!
 ## Change log
 4.22.1:
